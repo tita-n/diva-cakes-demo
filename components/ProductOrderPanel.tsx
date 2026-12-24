@@ -7,20 +7,31 @@ import { waLink } from "@/lib/site";
 import { HeartIcon, InfoIcon, WhatsAppIcon } from "./Icons";
 
 export default function ProductOrderPanel({ product }: { product: Product }) {
+  const hasVariants = !!product.variants && product.variants.length > 0;
+  const [variantIdx, setVariantIdx] = useState(0);
   const [size, setSize] = useState(product.sizes[0] || "");
   const [flavour, setFlavour] = useState(product.flavours[0] || "");
   const [quantity, setQuantity] = useState("1");
   const [message, setMessage] = useState("");
 
+  const variant = hasVariants ? product.variants![variantIdx] : null;
+  const shownPrice = variant ? variant[1] : product.price;
+  const canOrder = product.price !== null || hasVariants;
+  const chosenSize = variant ? variant[0] : size;
+  const chosenFlavour = variant ? "" : flavour;
+
   const orderHref = `/order?cake=${encodeURIComponent(product.slug)}&size=${encodeURIComponent(
-    size
-  )}&flavour=${encodeURIComponent(flavour)}&qty=${encodeURIComponent(quantity)}`;
+    chosenSize
+  )}&flavour=${encodeURIComponent(chosenFlavour)}&qty=${encodeURIComponent(quantity)}`;
 
   const waMessage = [
     `Hello Diva Cakes! I would like to order:`,
-    `• Cake: ${product.name} (from ${formatNaira(product.price)})`,
-    size ? `• Size: ${size}` : null,
-    flavour ? `• Flavour: ${flavour}` : null,
+    `• Cake: ${product.name}${
+      product.price === null ? " (price on request)" : ` (from ${formatNaira(product.price)})`
+    }`,
+    variant ? `• Option: ${variant[0]} — ${formatNaira(variant[1])}` : null,
+    !variant && size ? `• Size: ${size}` : null,
+    !variant && flavour ? `• Flavour: ${flavour}` : null,
     `• Quantity: ${quantity}`,
     message ? `• Message on cake: ${message}` : null,
     `Please confirm price and delivery for my date.`,
@@ -44,26 +55,59 @@ export default function ProductOrderPanel({ product }: { product: Product }) {
       </div>
       <h1>{product.name}</h1>
       <div className="product-price">
-        <small>Price from &nbsp;</small>
-        {formatNaira(product.price)}
+        {shownPrice === null ? (
+          <>
+            <small>Price &nbsp;</small>
+            Price on request
+          </>
+        ) : (
+          <>
+            <small>{variant ? "Selected &nbsp;" : "Price from &nbsp;"}</small>
+            {formatNaira(shownPrice)}
+          </>
+        )}
       </div>
       <p className="product-desc">{product.description}</p>
 
       <div className="opt-grid">
-        {product.sizes.length > 0 ? (
+        {hasVariants ? (
           <div className="field">
-            <label htmlFor="size">Size</label>
-            <select id="size" value={size} onChange={(e) => setSize(e.target.value)}>
-              {product.sizes.map((s) => (
-                <option key={s} value={s}>
-                  {s}
+            <label htmlFor="variant">Size &amp; flavour (store prices)</label>
+            <select
+              id="variant"
+              value={variantIdx}
+              onChange={(e) => setVariantIdx(Number(e.target.value))}
+            >
+              {product.variants!.map((v, i) => (
+                <option key={v[0] + i} value={i}>
+                  {v[0]} — {formatNaira(v[1])}
                 </option>
               ))}
             </select>
+            {product.price !== null ? (
+              <span className="hint">
+                Store price from {formatNaira(product.price)}. Other options are priced as shown.
+              </span>
+            ) : null}
           </div>
-        ) : null}
+        ) : (
+          <div className="field">
+            {product.sizes.length > 0 ? (
+              <>
+                <label htmlFor="size">Size</label>
+                <select id="size" value={size} onChange={(e) => setSize(e.target.value)}>
+                  {product.sizes.map((s) => (
+                    <option key={s} value={s}>
+                      {s}
+                    </option>
+                  ))}
+                </select>
+              </>
+            ) : null}
+          </div>
+        )}
         <div className="opt-grid" style={{ gridTemplateColumns: "1fr 110px", gap: 12 }}>
-          {product.flavours.length > 0 ? (
+          {!hasVariants && product.flavours.length > 0 ? (
             <div className="field">
               <label htmlFor="flavour">Flavour</label>
               <select id="flavour" value={flavour} onChange={(e) => setFlavour(e.target.value)}>
@@ -103,9 +147,11 @@ export default function ProductOrderPanel({ product }: { product: Product }) {
       </div>
 
       <div className="product-actions">
-        <Link href={orderHref} className="btn btn-primary">
-          Order this cake
-        </Link>
+        {canOrder ? (
+          <Link href={orderHref} className="btn btn-primary">
+            Order this cake
+          </Link>
+        ) : null}
         <a
           className="btn btn-wa"
           href={waLink(waMessage)}
@@ -134,7 +180,11 @@ export default function ProductOrderPanel({ product }: { product: Product }) {
         </div>
         <div>
           <HeartIcon />
-          <span>Final price depends on size, design and finishing. We confirm on WhatsApp before you pay.</span>
+          <span>
+            {canOrder
+              ? "Prices match the Diva Cakes online store. Final price depends on size and finishing. We confirm on WhatsApp before you pay."
+              : "This item is not listed with a price online. Message us on WhatsApp for a quote."}
+          </span>
         </div>
       </div>
     </div>
