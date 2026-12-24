@@ -1,0 +1,231 @@
+/* Weddings */
+.wedding-hero {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  min-height: 420px;
+  display: flex;
+  align-items: flex-end;
+  color: #fff;
+  margin-top: 22px;
+  background: var(--berry-dark);
+}
+.wedding-hero img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.wedding-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(42, 28, 26, 0.05) 0%, rgba(42, 16, 24, 0.78) 100%);
+}
+.wedding-hero-inner {
+  position: relative;
+  z-index: 1;
+  padding: 26px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 640px;
+}
+.wedding-hero h1 {
+  font-size: clamp(34px, 8vw, 56px);
+}
+.wedding-hero p {
+  color: #f4e3da;
+  font-size: 16px;
+}
+.wedding-hero .eyebrow {
+  color: #f0cdb9;
+}
+.wedding-hero .eyebrow::before {
+  background: #f0cdb9;
+}
+.wedding-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.wcard {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  background: var(--blush);
+  color: #fff;
+}
+.wcard img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.wcard:hover img {
+  transform: scale(1.05);
+}
+.wcard::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 40%, rgba(42, 16, 24, 0.82) 100%);
+}
+.wcard-body {
+  position: absolute;
+  inset: auto 0 0 0;
+  z-index: 1;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.wcard-body h3 {
+  font-size: 18px;
+  line-height: 1.2;
+}
+.wcard-body span {
+  font-size: 13px;
+  color: #f0d6ca;
+  font-weight: 500;
+}
+
+/* About */
+.story {
+  display: grid;
+  gap: 26px;
+}
+.story-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: #5a443f;
+}
+.story-copy h2 {
+  font-size: clamp(28px, 5.6vw, 40px);
+  color: var(--ink);
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.stat {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 18px 16px;
+}
+.stat strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 30px;
+  color: var(--berry);
+  line-height: 1.1;
+}
+.stat span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.values {
+  display: grid;
+  gap: 14px;
+}
+.value {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+.value-ic {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  background: var(--blush);
+  color: var(--berry);
+  display: grid;
+  place-items: center;
+  margin-bottom: 12px;
+}
+.value-ic svg {
+  width: 22px;
+  height: 22px;
+}
+.value h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+.value p {
+  font-size: 14.5px;
+  color: var(--muted);
+}
+
+/* Outlets */
+.outlets-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 28px 0 12px;
+}
+.outlets-head h3 {
+  font-size: 24px;
+}
+.outlets-head span {
+  font-size: 12.5px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.outlet-grid {
+  display: grid;
+  gap: 10px;
+}
+.outlet {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 15px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.outlet-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.outlet strong {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 600;
+}
+.outlet-hours {
+  font-size: 12px;
+  color: var(--berry);
+  background: var(--blush);
+  padding: 3px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.outlet-addr {
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.inline-ic {
+  width: 15px;
+  height: 15px;
+  display: inline-block;
+  vertical-align: -2px;
+  margin-right: 4px;
+}
+.footer-col .inline-ic {
+  color: #e7b8a5;
+}
