@@ -12,10 +12,14 @@ export default function ProductCard({ product }: { product: Product }) {
         <h3>{product.name}</h3>
         <p>{product.blurb}</p>
         <div className="pcard-foot">
-          <span className="pcard-price">
-            <small>From</small>
-            {formatNaira(product.price)}
-          </span>
+          {product.price === null ? (
+            <span className="pcard-price">Price on request</span>
+          ) : (
+            <span className="pcard-price">
+              <small>From</small>
+              {formatNaira(product.price)}
+            </span>
+          )}
           <span className="pcard-link">View cake →</span>
         </div>
       </div>
