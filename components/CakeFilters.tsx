@@ -1,21 +1,20 @@
 "use client";
 
-import { useMemo, useState } from "react";
-import { useSearchParams } from "next/navigation";
+import { useEffect, useMemo, useState } from "react";
 import { OCCASIONS, TYPES, type Product } from "@/lib/products";
 import ProductCard from "./ProductCard";
 
 export default function CakeFilters({ products }: { products: Product[] }) {
-  const params = useSearchParams();
-  const initialOccasion = params.get("occasion") || "All";
-  const initialType = params.get("type") || "All";
+  const [occasion, setOccasion] = useState("All");
+  const [type, setType] = useState("All");
 
-  const [occasion, setOccasion] = useState(
-    (OCCASIONS as readonly string[]).includes(initialOccasion) ? initialOccasion : "All"
-  );
-  const [type, setType] = useState(
-    (TYPES as readonly string[]).includes(initialType) ? initialType : "All"
-  );
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const qOcc = params.get("occasion") || "All";
+    const qType = params.get("type") || "All";
+    if ((OCCASIONS as readonly string[]).includes(qOcc)) setOccasion(qOcc);
+    if ((TYPES as readonly string[]).includes(qType)) setType(qType);
+  }, []);
 
   const filtered = useMemo(() => {
     return products.filter((p) => {
