@@ -1,0 +1,98 @@
+import { CAKE_SIZES, TIERED_SIZES, standardFlavours, type Product } from "./types";
+
+export const cakeGroup2: Product[] = [
+  {
+    slug: "gender-reveal-cake",
+    name: "Gender Reveal Cake",
+    price: 25400,
+    occasions: ["Kids", "Birthday"],
+    types: ["Buttercream"],
+    image: "https://www.codebuff.com/api/v1/generate-image/9ebbfcae-336f-4f5d-b71b-54d970937680.jpg",
+    blurb: "The big reveal is hiding inside the first slice.",
+    description:
+      "Keep the secret in the middle. Choose a neutral exterior and pick pink or blue for the inside. We do not write the colour on the outside, so the reveal stays a surprise until the knife goes in.",
+    sizes: CAKE_SIZES,
+    flavours: standardFlavours,
+    badge: "Baby shower favourite",
+  },
+  {
+    slug: "pj-mask-cake",
+    name: "PJ Mask Cake",
+    price: 25400,
+    occasions: ["Kids"],
+    types: ["Fondant"],
+    image: "https://www.codebuff.com/api/v1/generate-image/9ebbfcae-336f-4f5d-b71b-54d970937680.jpg",
+    blurb: "Heroes, masks and bright colours for little fans.",
+    description:
+      "A fun, colourful fondant cake themed around the PJ Mask heroes. We build the characters and decorations in edible sugar work, then finish the board with the birthday child's name.",
+    sizes: CAKE_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "bluey-character-cake",
+    name: "Bluey Character Cake",
+    price: 29500,
+    occasions: ["Kids"],
+    types: ["Fondant"],
+    image: "https://www.codebuff.com/api/v1/generate-image/9ebbfcae-336f-4f5d-b71b-54d970937680.jpg",
+    blurb: "Playful character sculpting in bright, happy colours.",
+    description:
+      "A custom fondant cake inspired by Bluey, made for little fans. Hand-sculpted character details, bright piped accents and a bold name topper. Tell us your child's favourite colour and we will match the cake to the party.",
+    sizes: CAKE_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "colorful-flower-birthday-cake",
+    name: "Colorful Flower Birthday Cake",
+    price: 37400,
+    occasions: ["Birthday"],
+    types: ["Buttercream"],
+    image: "https://divacakes.com.ng/cdn/shop/files/diva-home-banner-roses-desktop.jpg?v=1789052346&width=1600",
+    blurb: "A garden of piped blooms on a tall buttercream cake.",
+    description:
+      "Abundant, colourful and joyful. This buttercream cake is covered with piped flowers in a cheerful mix of colours, with a birthday message in gold or chocolate. A strong pick for milestone birthdays and garden parties.",
+    sizes: CAKE_SIZES,
+    flavours: standardFlavours,
+    bestSeller: true,
+  },
+  {
+    slug: "butterfly-themed-cake",
+    name: "Butterfly themed Cake",
+    price: 47600,
+    occasions: ["Birthday", "Kids"],
+    types: ["Fondant", "Buttercream"],
+    image: "https://www.codebuff.com/api/v1/generate-image/411346ef-ca86-4aea-8378-547333ba4686.jpg",
+    blurb: "Delicate butterflies and soft blush tones.",
+    description:
+      "A dreamy design for butterfly lovers of any age. Sugar butterflies flutter across a soft blush cake with roses and gold accents. Available in buttercream or fondant, with custom colours to match your decor.",
+    sizes: CAKE_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "christmas-cake",
+    name: "Christmas Cake",
+    price: 48000,
+    occasions: ["Anniversary", "Corporate"],
+    types: ["Buttercream"],
+    image: "https://divacakes.com.ng/cdn/shop/files/Diva_Cakes_Festive_Fruitcake_Gift_Box.png?v=1797413701&width=1000",
+    blurb: "Rich festive fruit cake, finely finished and boxed to share.",
+    description:
+      "Our Christmas Cake is rich, fruity and soaked in festive warmth. Decorated with seasonal details and packed in a gift box, it makes a lovely centrepiece for the family table or a gift for clients and friends.",
+    sizes: CAKE_SIZES,
+    flavours: standardFlavours,
+    badge: "Seasonal",
+  },
+  {
+    slug: "cheers-to-fatherhood",
+    name: "Cheers to Fatherhood",
+    price: 54800,
+    occasions: ["Dedication", "Birthday"],
+    types: ["Fondant"],
+    image: "https://divacakes.com.ng/cdn/shop/files/Elegant_Beige_30th_Birthday_Cake_1.png?v=1793637295&width=1000",
+    blurb: "A bold, tailored design to celebrate dad.",
+    description:
+      "For the dad-to-be or the proud new father. A tailored fondant cake with a smart finish, edible shirt or tie detail and a personal greeting. A great surprise for baby showers and fatherhood celebrations.",
+    sizes: CAKE_SIZES,
+    flavours: standardFlavours,
+  },
+];

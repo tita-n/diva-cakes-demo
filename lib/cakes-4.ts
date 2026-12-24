@@ -1,0 +1,97 @@
+import { CAKE_SIZES, TIERED_SIZES, standardFlavours, type Product } from "./types";
+
+export const cakeGroup4: Product[] = [
+  {
+    slug: "graduation-cake",
+    name: "Graduation Cake",
+    price: 85500,
+    occasions: ["Birthday", "Corporate"],
+    types: ["Buttercream", "Fondant"],
+    image: "https://divacakes.com.ng/cdn/shop/files/Elegant_Beige_30th_Birthday_Cake_1.png?v=1793637295&width=1000",
+    blurb: "Caps, scrolls and well-earned congratulations.",
+    description:
+      "Celebrate the degree in style. A graduation cake with a fondant cap and scroll, school colours and the graduate's name and class. Choose your flavour and we will deliver to the party.",
+    sizes: CAKE_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "nurse-cake",
+    name: "Nurse Cake",
+    price: 90000,
+    occasions: ["Birthday"],
+    types: ["Fondant"],
+    image: "https://divacakes.com.ng/cdn/shop/files/Elegant_Beige_30th_Birthday_Cake_1.png?v=1793637295&width=1000",
+    blurb: "A caring design for the nurse in your life.",
+    description:
+      "Honour the nurse who cares for others. A sculpted fondant cake with a nursing cap, stethoscope and personal message, finished in the colours of their uniform or school.",
+    sizes: CAKE_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "brand-in-bloom-cake",
+    name: "Brand in Bloom Cake",
+    price: 96000,
+    occasions: ["Corporate"],
+    types: ["Fondant", "Tiered"],
+    image: "https://divacakes.com.ng/cdn/shop/files/ElegantBlack-and-WhiteCorporateAnniversaryCake_1.png?v=1793983827&width=1000",
+    blurb: "Your logo, your colours, in full bloom.",
+    description:
+      "A corporate showpiece that puts your brand front and centre. Two tiers in your brand colours, an edible logo plaque and florals that make it event-ready. Ideal for product launches, anniversaries and press days.",
+    sizes: TIERED_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "diva-brand-cake",
+    name: "Diva Brand Cake",
+    price: 106000,
+    occasions: ["Corporate", "Anniversary"],
+    types: ["Fondant", "Tiered"],
+    image: "https://divacakes.com.ng/cdn/shop/files/ElegantBlack-and-WhiteCorporateAnniversaryCake_1.png?v=1793983827&width=1000",
+    blurb: "The house special: a bold two-tier brand statement.",
+    description:
+      "Our decorators' favourite corporate brief. A two-tier fondant cake with a bold brand plaque, colour-matched stripes and a tailored topper. Tell us your industry and we will add relevant edible details.",
+    sizes: TIERED_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "blush-cake",
+    name: "Blush Cake",
+    price: 149400,
+    occasions: ["Wedding", "Anniversary"],
+    types: ["Buttercream", "Tiered"],
+    image: "https://www.codebuff.com/api/v1/generate-image/411346ef-ca86-4aea-8378-547333ba4686.jpg",
+    blurb: "Soft blush tiers with edible gold leaf and fresh roses.",
+    description:
+      "Our most-loved luxury design. Two blush buttercream tiers scattered with edible gold leaf and dressed with roses. A romantic centrepiece for engagements, anniversaries and intimate weddings.",
+    sizes: TIERED_SIZES,
+    flavours: standardFlavours,
+    badge: "Signature",
+    bestSeller: true,
+  },
+  {
+    slug: "whimsical-wedding-cake",
+    name: "Whimsical Wedding Cake",
+    price: 200800,
+    occasions: ["Wedding"],
+    types: ["Tiered", "Fondant"],
+    image: "https://divacakes.com.ng/cdn/shop/files/woo-24196-0.jpg?v=1794864383&width=1200",
+    blurb: "A playful, floral tiered cake for a joyful celebration.",
+    description:
+      "A whimsical wedding cake with tiered fondant, cascading sugar roses and delicate piped details. We tailor colours and florals to your aisle and reception styling. Pre-order at least one week ahead for weddings.",
+    sizes: TIERED_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "flowery-cake",
+    name: "Flowery Cake",
+    price: 247600,
+    occasions: ["Wedding", "Birthday"],
+    types: ["Tiered", "Fondant"],
+    image: "https://www.codebuff.com/api/v1/generate-image/411346ef-ca86-4aea-8378-547333ba4686.jpg",
+    blurb: "A full cascade of sugar flowers on tiered fondant.",
+    description:
+      "A statement cake covered in hand-made sugar flowers. Each bloom is shaped and dusted by our decorators, then arranged across the tiers for a luxurious, garden-inspired finish.",
+    sizes: TIERED_SIZES,
+    flavours: standardFlavours,
+  },
+];

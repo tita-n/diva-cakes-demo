@@ -1,0 +1,98 @@
+import { CAKE_SIZES, TIERED_SIZES, standardFlavours, type Product } from "./types";
+
+export const cakeGroup3: Product[] = [
+  {
+    slug: "valentine-cake",
+    name: "Valentine Cake",
+    price: 59000,
+    occasions: ["Anniversary"],
+    types: ["Buttercream"],
+    image: "https://divacakes.com.ng/cdn/shop/files/Love_Faith_Anniversary_Cake_2.png?v=1793974256&width=1000",
+    blurb: "Roses, red and romance for the one you love.",
+    description:
+      "A romantic showstopper with piped roses, red and cream buttercream and gold pearls. Add a love note on top and we will deliver it to your partner's home or office on the day.",
+    sizes: CAKE_SIZES,
+    flavours: standardFlavours,
+    badge: "Seasonal",
+  },
+  {
+    slug: "spiderman-themed-cake",
+    name: "Spiderman themed cake",
+    price: 59000,
+    occasions: ["Kids"],
+    types: ["Fondant"],
+    image: "https://www.codebuff.com/api/v1/generate-image/9ebbfcae-336f-4f5d-b71b-54d970937680.jpg",
+    blurb: "Web-slinging action in a sculpted fondant cake.",
+    description:
+      "A bold superhero cake built for the biggest fans. Hand-modelled character and web details in sugar paste, bright colours and the child's name across the board. A guaranteed hit at the party.",
+    sizes: CAKE_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "whimsical-themed-cake",
+    name: "Whimsical Themed Cake",
+    price: 59000,
+    occasions: ["Birthday"],
+    types: ["Fondant", "Tiered"],
+    image: "https://www.codebuff.com/api/v1/generate-image/411346ef-ca86-4aea-8378-547333ba4686.jpg",
+    blurb: "A two-tier design with a playful, fairytale feel.",
+    description:
+      "Let us bring your idea to life. The Whimsical Themed Cake is a two-tier statement cake with custom colours, toppers and sculpted details. Share your mood board on WhatsApp and our decorators will design around it.",
+    sizes: TIERED_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "court-wedding-cake",
+    name: "Court Wedding Cake",
+    price: 62500,
+    occasions: ["Wedding"],
+    types: ["Tiered", "Buttercream"],
+    image: "https://divacakes.com.ng/cdn/shop/files/woo-24196-0.jpg?v=1794864383&width=1200",
+    blurb: "A refined two-tier cake for a civil ceremony.",
+    description:
+      "An elegant cake for the registry and a small reception. Smooth buttercream, soft piping and a delicate floral finish. We can size this cake for an intimate gathering of 20 to 60 guests.",
+    sizes: TIERED_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "birthday-squad",
+    name: "Birthday Squad",
+    price: 70800,
+    occasions: ["Birthday", "Kids"],
+    types: ["Fondant", "Tiered"],
+    image: "https://www.codebuff.com/api/v1/generate-image/9ebbfcae-336f-4f5d-b71b-54d970937680.jpg",
+    blurb: "Bright tiers built for a group celebration.",
+    description:
+      "A fun two-tier fondant cake for parties with a big guest list. Colourful blocks, stars, toppers and the birthday star's name. We can theme it to match any party colour scheme.",
+    sizes: TIERED_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "elegant-tuxedo-cake",
+    name: "Elegant Tuxedo Cake",
+    price: 75000,
+    occasions: ["Birthday", "Corporate"],
+    types: ["Fondant"],
+    image: "https://divacakes.com.ng/cdn/shop/files/Elegant30thBirthdayCakeDisplay_1_1.png?v=1793637278&width=1000",
+    blurb: "Tailored fondant with a jacket, bow tie and a smart finish.",
+    description:
+      "A sharp, tailored cake for the gentleman's birthday or a corporate gala. Fondant jacket lapels, bow tie and buttons, finished with a monogram or company mark. Clean, classy and photo-ready.",
+    sizes: CAKE_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "redvelvet-cherry-drip-cake",
+    name: "Redvelvet Cherry Drip Cake",
+    price: 85000,
+    occasions: ["Birthday", "Anniversary"],
+    types: ["Buttercream"],
+    image: "https://divacakes.com.ng/cdn/shop/files/diva-classic.png?v=1782429120&width=1000",
+    blurb: "Red velvet layers, cream cheese frosting and a cherry drip.",
+    description:
+      "Our signature red velvet, layered with cream cheese frosting and finished with a glossy cherry drip and fresh cherries. A rich, bold centrepiece for birthdays and anniversaries.",
+    sizes: CAKE_SIZES,
+    flavours: ["Red Velvet", "Diva Premium", "Double Delight"],
+    badge: "Signature",
+    bestSeller: true,
+  },
+];
