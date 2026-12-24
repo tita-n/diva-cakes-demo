@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { PRODUCTS, formatNaira } from "@/lib/products";
+import { PRODUCTS, priceLabel } from "@/lib/products";
 import { ClockIcon } from "./Icons";
 
 export default function WeddingCollection() {
@@ -12,7 +12,7 @@ export default function WeddingCollection() {
             <img src={p.image} alt={p.name} loading="lazy" />
             <div className="wcard-body">
               <h3>{p.name}</h3>
-              <span>From {formatNaira(p.price)}</span>
+              <span>{priceLabel(p)}</span>
             </div>
           </Link>
         ))}

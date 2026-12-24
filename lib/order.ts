@@ -43,14 +43,27 @@ export function mapExtraType(slug: string) {
       return "Cupcakes";
     case "cake-in-a-can":
       return "Cake in a Can";
-    case "cake-slices":
+    case "cakes-slices-dessert":
+    case "cakes-slices-uniced":
       return "Cake Slices";
+    case "redvelvet-cupcakes":
+      return "Cupcakes";
+    case "loaf-cakes":
+      return "Loaf Cakes";
     case "muffins":
       return "Muffins";
     case "banana-loaves":
       return "Banana Loaves";
     case "small-chops":
       return "Small Chops";
+    case "cookies":
+      return "Cookies";
+    case "chin-chin":
+      return "Chin Chin";
+    case "bread":
+      return "Bread";
+    case "cake-parfait":
+      return "Cake Parfait";
     default:
       return "Celebration cake";
   }
