@@ -28,11 +28,14 @@ export const FLAVOURS = [
 
 export type Flavour = (typeof FLAVOURS)[number];
 
+export type Variant = [name: string, price: number];
+
 export type Product = {
   slug: string;
   name: string;
-  price: number;
+  price: number | null;
   priceNote?: string;
+  variants?: Variant[];
   occasions: Occasion[];
   types: CakeType[];
   image: string;
