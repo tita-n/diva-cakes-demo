@@ -1,0 +1,150 @@
+/* Hero */
+.hero {
+  position: relative;
+  padding: 34px 0 48px;
+  overflow: hidden;
+  background:
+    radial-gradient(60% 80% at 90% 10%, rgba(246, 224, 216, 0.9), transparent 70%),
+    radial-gradient(50% 60% at 0% 90%, rgba(244, 233, 220, 0.9), transparent 70%);
+}
+.hero-grid {
+  display: grid;
+  gap: 30px;
+  align-items: center;
+}
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.hero h1 {
+  font-size: clamp(38px, 9.5vw, 66px);
+  line-height: 1.02;
+}
+.hero h1 em {
+  font-style: italic;
+  color: var(--berry);
+}
+.hero-lead {
+  font-size: 17px;
+  color: #5a443f;
+  max-width: 500px;
+}
+.hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.hero-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  padding-top: 6px;
+  font-size: 14px;
+  color: #55403b;
+}
+.hero-points span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.hero-points svg {
+  width: 17px;
+  height: 17px;
+  color: var(--berry);
+}
+.hero-media {
+  position: relative;
+}
+.hero-photo {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  aspect-ratio: 4 / 3.4;
+  background: var(--blush);
+}
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-cap {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border-radius: 18px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  box-shadow: var(--shadow-soft);
+}
+.hero-cap strong {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 600;
+  display: block;
+  line-height: 1.2;
+}
+.hero-cap span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.hero-cap .price {
+  font-family: var(--serif);
+  color: var(--berry);
+  font-size: 18px;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+/* Occasion strip */
+.occasions {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.occasion {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+  min-height: 68px;
+}
+.occasion:hover {
+  border-color: var(--blush-deep);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-soft);
+}
+.occasion-ic {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: var(--blush);
+  display: grid;
+  place-items: center;
+  color: var(--berry);
+  flex-shrink: 0;
+}
+.occasion-ic svg {
+  width: 20px;
+  height: 20px;
+}
+.occasion strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.occasion span {
+  font-size: 12.5px;
+  color: var(--muted);
+}
