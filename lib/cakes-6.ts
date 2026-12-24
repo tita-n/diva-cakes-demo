@@ -1,0 +1,75 @@
+import { CAKE_SIZES, TIERED_SIZES, standardFlavours, type Product } from "./types";
+
+export const cakeGroup6: Product[] = [
+  {
+    slug: "cupcakes",
+    name: "Cupcakes",
+    price: 1800,
+    priceNote: "from",
+    occasions: ["Birthday", "Kids", "Corporate", "Wedding"],
+    types: ["Cupcakes"],
+    image: "https://divacakes.com.ng/cdn/shop/files/Marbled_Chocolate_Vanilla_Muffin_on_Rustic_Board_1.png?v=1793973834&width=1000",
+    blurb: "Swirled buttercream, pastel sprinkles, boxed to share.",
+    description:
+      "Soft sponge cupcakes topped with our signature buttercream and finished with sprinkles or custom toppers. Order a box for parties, office treats or to accompany a celebration cake.",
+    sizes: ["Box of 6", "Box of 12", "Box of 24"],
+    flavours: standardFlavours,
+    bestSeller: true,
+  },
+  {
+    slug: "cake-slices",
+    name: "Cake Slices",
+    price: 1800,
+    priceNote: "from",
+    occasions: ["Birthday", "Corporate"],
+    types: [],
+    image: "https://divacakes.com.ng/cdn/shop/files/diva-classic.png?v=1782429120&width=1000",
+    blurb: "Fresh cut slices of our signature cakes.",
+    description:
+      "Can't decide? Pick a box of fresh slices from our signature cakes. Packed neatly for sharing and delivered same-day across Lagos.",
+    sizes: ["Single slice", "Box of 4", "Box of 6"],
+    flavours: standardFlavours,
+  },
+  {
+    slug: "muffins",
+    name: "Muffins",
+    price: 1800,
+    priceNote: "from",
+    occasions: ["Birthday", "Corporate"],
+    types: [],
+    image: "https://divacakes.com.ng/cdn/shop/files/Chocolate_Chip_Muffin_Delight_1.png?v=1793973839&width=1000",
+    blurb: "Soft, sweet and baked fresh in the morning.",
+    description:
+      "Moist, freshly baked muffins in flavour varieties that change daily. A simple treat for breakfast, office meetings or the family table.",
+    sizes: ["Single muffin", "Box of 6", "Box of 12"],
+    flavours: ["Vanilla", "Chocolate Chip", "Red Velvet"],
+  },
+  {
+    slug: "banana-loaves",
+    name: "Banana Loaves",
+    price: 5000,
+    priceNote: "from",
+    occasions: ["Birthday", "Corporate"],
+    types: ["Loaf"],
+    image: "https://www.codebuff.com/api/v1/generate-image/b773d536-3676-44ef-809b-603ac476e71e.jpg",
+    blurb: "Freshly baked banana loaf, ready to slice.",
+    description:
+      "Our freshly baked banana loaf, wrapped and ready to slice. Soft, fragrant and best with a cup of tea. Also available as a whole loaf for the office or family.",
+    sizes: ["Loaf", "Large loaf"],
+    flavours: ["Classic Banana", "Chocolate Chip Banana"],
+  },
+  {
+    slug: "small-chops",
+    name: "Small Chops",
+    price: 5000,
+    priceNote: "from",
+    occasions: ["Birthday", "Corporate", "Wedding"],
+    types: [],
+    image: "https://divacakes.com.ng/cdn/shop/files/Chin_Chin_1.jpg?v=1793635832&width=1000",
+    blurb: "Crunchy party bites and chin chin for any gathering.",
+    description:
+      "Party packs of our crunchy small chops and chin chin. Order alongside your cake for a complete celebration spread. Delivery available across Lagos.",
+    sizes: ["Small tray", "Medium tray", "Large tray"],
+    flavours: [],
+  },
+];

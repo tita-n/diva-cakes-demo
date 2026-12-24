@@ -1,0 +1,97 @@
+import { CAKE_SIZES, TIERED_SIZES, standardFlavours, type Product } from "./types";
+
+export const cakeGroup5: Product[] = [
+  {
+    slug: "here-comes-the-bride-cake",
+    name: "Here Comes the Bride Cake",
+    price: 279600,
+    occasions: ["Wedding"],
+    types: ["Tiered", "Fondant"],
+    image: "https://divacakes.com.ng/cdn/shop/files/woo-24196-0.jpg?v=1794864383&width=1200",
+    blurb: "Elegant tiers for the bride's big entrance.",
+    description:
+      "A grand wedding cake with classic piping, suspended tiers and a beautiful floral finish. We coordinate delivery, setup and placement with your venue so it is ready before the guests arrive.",
+    sizes: TIERED_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "corporate-birthday-cake",
+    name: "Corporate Birthday Cake",
+    price: 300800,
+    occasions: ["Corporate", "Birthday"],
+    types: ["Tiered", "Fondant"],
+    image: "https://divacakes.com.ng/cdn/shop/files/ElegantBlack-and-WhiteCorporateAnniversaryCake_1.png?v=1793983827&width=1000",
+    blurb: "Large-format branded cake for company milestones.",
+    description:
+      "A large three-tier cake designed for company anniversaries and staff celebrations. Branded plaque, logo colours and a bold message, enough to serve a full office.",
+    sizes: TIERED_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "the-birthday-special-cake",
+    name: "The Birthday Special Cake",
+    price: 369200,
+    occasions: ["Birthday"],
+    types: ["Tiered", "Fondant", "Buttercream"],
+    image: "https://www.codebuff.com/api/v1/generate-image/411346ef-ca86-4aea-8378-547333ba4686.jpg",
+    blurb: "A grand multi-tier centrepiece for landmark birthdays.",
+    description:
+      "For the big one. A three-tier showpiece with a custom theme, sculpted toppers and luxury finishes. We work closely with you on the design, then deliver and set up at your venue.",
+    sizes: TIERED_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "traditional-wedding-cake",
+    name: "Traditional Wedding Cake",
+    price: 375200,
+    occasions: ["Wedding"],
+    types: ["Tiered", "Fondant"],
+    image: "https://divacakes.com.ng/cdn/shop/files/woo-24196-0.jpg?v=1794864383&width=1200",
+    blurb: "Rich cultural detail for the engagement ceremony.",
+    description:
+      "A traditional wedding cake designed for the introduction and engagement. Tiers in rich colours with cultural motifs, matching fabric-inspired patterns and hand-made sugar flowers. Pre-order at least one week ahead.",
+    sizes: TIERED_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "igbo-traditional-wedding-cake",
+    name: "Igbo Traditional Wedding Cake",
+    price: 388200,
+    occasions: ["Wedding"],
+    types: ["Tiered", "Fondant"],
+    image: "https://divacakes.com.ng/cdn/shop/files/woo-24196-0.jpg?v=1794864383&width=1200",
+    blurb: "Culturally styled tiers for an Igbo traditional wedding.",
+    description:
+      "A richly detailed cake for the Igbo traditional wedding. Coral and gold tones, cultural patterns, palm motifs and elegant florals across multiple tiers. We design with your family colours in mind.",
+    sizes: TIERED_SIZES,
+    flavours: standardFlavours,
+  },
+  {
+    slug: "luxurious-wedding-cake",
+    name: "Luxurious Wedding Cake",
+    price: 606700,
+    occasions: ["Wedding"],
+    types: ["Tiered", "Fondant"],
+    image: "https://divacakes.com.ng/cdn/shop/files/woo-24196-0.jpg?v=1794864383&width=1200",
+    blurb: "Our flagship: a multi-tier wedding masterpiece.",
+    description:
+      "Our flagship wedding cake. Four or more tiers, hand-made sugar flowers, gold detailing and a premium finish. Includes design consultation, delivery and full setup at your venue. Pre-order at least two weeks ahead.",
+    sizes: TIERED_SIZES,
+    flavours: standardFlavours,
+    badge: "Flagship",
+  },
+  {
+    slug: "cake-in-a-can",
+    name: "Cake in a Can",
+    price: 3500,
+    priceNote: "from",
+    occasions: ["Birthday", "Corporate"],
+    types: ["Cake in a Can"],
+    image: "https://divacakes.com.ng/cdn/shop/files/diva-mix.png?v=1782429063&width=1000",
+    blurb: "Layered cake in a sleek can. A sweet gift or party favour.",
+    description:
+      "Layered sponge and buttercream, packed into a neat can. Easy to share and lovely as a party favour, a thank-you gift or an add-on to any order. Choose from our four signature flavours.",
+    sizes: ["Single can", "Box of 4", "Box of 6"],
+    flavours: standardFlavours,
+  },
+];
