@@ -56,13 +56,10 @@ export default function ProductOrderPanel({ product }: { product: Product }) {
       <h1>{product.name}</h1>
       <div className="product-price">
         {shownPrice === null ? (
-          <>
-            <small>Price &nbsp;</small>
-            Price on request
-          </>
+          <span>Price on request</span>
         ) : (
           <>
-            <small>{variant ? "Selected &nbsp;" : "Price from &nbsp;"}</small>
+            <small>{variant ? "Selected" : "Price from"}</small>
             {formatNaira(shownPrice)}
           </>
         )}
