@@ -51,9 +51,9 @@ export default function Hero() {
           <Link href="/cakes/blush-cake" className="hero-cap">
             <div>
               <strong>Blush Cake</strong>
-              <span>Two tiers · gold leaf · roses</span>
+              <span>Six layers · gold leaf · roses</span>
             </div>
-            <span className="price">₦149,400</span>
+            <span className="price">₦346,254</span>
           </Link>
         </div>
       </div>
