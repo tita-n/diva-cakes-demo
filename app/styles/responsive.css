@@ -1,0 +1,177 @@
+/* Responsive */
+@media (min-width: 640px) {
+  .wrap {
+    padding: 0 28px;
+  }
+  .occasions {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .products {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+  .form-card {
+    padding: 30px;
+  }
+  .form-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  .form-foot {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .form-foot .btn {
+    width: auto;
+  }
+  .flavours {
+    padding: 48px 40px;
+  }
+  .flavour-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+  .steps {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .cta-band {
+    padding: 52px 48px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .cta-band-copy {
+    max-width: 560px;
+  }
+  .wedding-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  .outlet-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .values {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .hero-photo {
+    aspect-ratio: 4 / 3;
+  }
+  .hero-cap {
+    left: 20px;
+    right: auto;
+    bottom: 20px;
+    padding: 14px 18px;
+    min-width: 250px;
+  }
+}
+
+@media (min-width: 900px) {
+  .section {
+    padding: 84px 0;
+  }
+  .hero {
+    padding: 56px 0 76px;
+  }
+  .hero-grid {
+    grid-template-columns: 1.05fr 1fr;
+    gap: 54px;
+  }
+  .hero-photo {
+    aspect-ratio: 4 / 4.3;
+  }
+  .split {
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+  }
+  .split.reverse .split-img {
+    order: 2;
+  }
+  .product {
+    grid-template-columns: 1.05fr 1fr;
+    gap: 48px;
+    padding-top: 30px;
+  }
+  .order-layout {
+    grid-template-columns: 1.5fr 1fr;
+    gap: 30px;
+  }
+  .order-side {
+    position: sticky;
+    top: 92px;
+  }
+  .story {
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+  }
+  .wedding-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .outlets-grid-2 {
+    columns: 2;
+    column-gap: 16px;
+  }
+  .outlet {
+    break-inside: avoid;
+    margin-bottom: 12px;
+  }
+  .outlets-grid-2 .outlet-grid {
+    display: block;
+  }
+  .values {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+  .occasion {
+    min-height: 76px;
+  }
+  .nav {
+    display: flex;
+  }
+  .btn.header-cta {
+    display: inline-flex;
+  }
+  .menu-btn {
+    display: none;
+  }
+  .mobile-menu {
+    display: none !important;
+  }
+  .footer-grid {
+    grid-template-columns: 1.6fr 1fr 1fr 1fr;
+    gap: 40px;
+  }
+  .products {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .wa-float {
+    right: 26px;
+    bottom: 26px;
+    padding: 15px 22px;
+    font-size: 15px;
+  }
+  .site-footer {
+    padding-bottom: 44px;
+  }
+  .page-hero {
+    padding: 60px 0 16px;
+  }
+  .flavour {
+    padding: 20px;
+  }
+  .section-head {
+    margin-bottom: 36px;
+  }
+}
