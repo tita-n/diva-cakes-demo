@@ -21,7 +21,9 @@ export async function generateMetadata({
   if (!product) return { title: "Cake not found" };
   return {
     title: product.name,
-    description: `${product.name} from \u20A6${product.price.toLocaleString("en-NG")} at Diva Cakes, Lagos. ${product.blurb}`,
+    description: `${product.name} ${
+      product.price === null ? "on request" : `from \u20A6${product.price.toLocaleString("en-NG")}`
+    } at Diva Cakes, Lagos. ${product.blurb}`,
   };
 }
 

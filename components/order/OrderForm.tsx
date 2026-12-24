@@ -8,7 +8,21 @@ import { buildOrderMessage, mapExtraType, matchSize, type OrderState } from "@/l
 import OrderFields from "./OrderFields";
 import { WhatsAppIcon } from "../Icons";
 
-const EXTRAS = ["cake-in-a-can", "cupcakes", "cake-slices", "muffins", "banana-loaves", "small-chops"];
+const EXTRAS = [
+  "cake-in-a-can",
+  "cupcakes",
+  "redvelvet-cupcakes",
+  "cakes-slices-dessert",
+  "cakes-slices-uniced",
+  "muffins",
+  "banana-loaves",
+  "loaf-cakes",
+  "cookies",
+  "chin-chin",
+  "bread",
+  "cake-parfait",
+  "small-chops",
+];
 
 export default function OrderForm() {
   const params = useSearchParams();
